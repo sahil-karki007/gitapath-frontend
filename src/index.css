@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f9f6f0;
+  color: #2c2c2c;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1ede6; }
+::-webkit-scrollbar-thumb { background: #a8c5a0; border-radius: 99px; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-in { animation: fadeIn 0.4s ease forwards; }
+
+/* Page Curl */
+@keyframes pageCurlNext {
+  0% { transform: perspective(2000px) rotateY(0deg); transform-origin: left center; }
+  100% { transform: perspective(2000px) rotateY(-180deg); transform-origin: left center; opacity: 0; }
+}
+@keyframes pageCurlPrev {
+  0% { transform: perspective(2000px) rotateY(0deg); transform-origin: right center; }
+  100% { transform: perspective(2000px) rotateY(180deg); transform-origin: right center; opacity: 0; }
+}
+@keyframes pageEntryNext {
+  0% { transform: perspective(2000px) rotateY(180deg); transform-origin: left center; opacity: 0; }
+  100% { transform: perspective(2000px) rotateY(0deg); transform-origin: left center; opacity: 1; }
+}
+@keyframes pageEntryPrev {
+  0% { transform: perspective(2000px) rotateY(-180deg); transform-origin: right center; opacity: 0; }
+  100% { transform: perspective(2000px) rotateY(0deg); transform-origin: right center; opacity: 1; }
+}
+.curl-out-next { animation: pageCurlNext 0.5s cubic-bezier(0.645, 0.045, 0.355, 1.000) forwards; backface-visibility: hidden; }
+.curl-out-prev { animation: pageCurlPrev 0.5s cubic-bezier(0.645, 0.045, 0.355, 1.000) forwards; backface-visibility: hidden; }
+.curl-in-next { animation: pageEntryNext 0.5s cubic-bezier(0.645, 0.045, 0.355, 1.000) forwards; backface-visibility: hidden; }
+.curl-in-prev { animation: pageEntryPrev 0.5s cubic-bezier(0.645, 0.045, 0.355, 1.000) forwards; backface-visibility: hidden; }
+
+/* Slide animations */
+@keyframes slideInRight {
+  from { transform: translateX(60px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+@keyframes slideInLeft {
+  from { transform: translateX(-60px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+@keyframes slideOutLeft {
+  from { transform: translateX(0); opacity: 1; }
+  to { transform: translateX(-60px); opacity: 0; }
+}
+@keyframes slideOutRight {
+  from { transform: translateX(0); opacity: 1; }
+  to { transform: translateX(60px); opacity: 0; }
+}
+
+.slide-in-right { animation: slideInRight 0.35s ease forwards; }
+.slide-in-left { animation: slideInLeft 0.35s ease forwards; }
+.slide-out-left { animation: slideOutLeft 0.35s ease forwards; }
+.slide-out-right { animation: slideOutRight 0.35s ease forwards; }
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes shimmerBar {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
