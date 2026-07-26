@@ -5,6 +5,8 @@ import Register from './pages/Register'
 import Dashboard from './pages/Dashboard'
 import Chapter from './pages/Chapter'
 import Bookmarks from './pages/Bookmarks'
+import ForgotPassword from './pages/ForgotPassword'
+import ResetPassword from './pages/ResetPassword'
 
 const PrivateRoute = ({ children }) => {
   const { user, loading } = useAuth()
@@ -35,6 +37,8 @@ function AppRoutes() {
       <Route path="/dashboard" element={<PrivateRoute><Dashboard /></PrivateRoute>} />
       <Route path="/chapter/:id" element={<PrivateRoute><Chapter /></PrivateRoute>} />
       <Route path="/bookmarks" element={<PrivateRoute><Bookmarks /></PrivateRoute>} />
+      <Route path="/forgot-password" element={<PublicRoute><ForgotPassword /></PublicRoute>} />
+      <Route path="/reset-password/:uid/:token" element={<PublicRoute><ResetPassword /></PublicRoute>} />
     </Routes>
   )
 }
