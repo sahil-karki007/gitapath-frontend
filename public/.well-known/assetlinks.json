@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.gitapath_frontend.twa",
+        "sha256_cert_fingerprints": ["19:B7:C2:3A:B4:BC:AB:9F:10:E3:8F:AA:B1:5A:56:3A:44:0A:B5:95:86:F4:A5:38:3C:62:B8:64:80:87:03:56"]
+      }
+    }]
