@@ -40,13 +40,9 @@ export default function Register() {
 
         {/* Logo */}
         <div style={{ textAlign: 'center', marginBottom: '32px' }}>
-          <div style={{
-            display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-            width: '80px', height: '80px', borderRadius: '24px',
-            background: 'linear-gradient(135deg, #1a3d2a, #4a7c59)',
-            fontSize: '40px', marginBottom: '16px',
-            boxShadow: '0 12px 32px rgba(74,124,89,0.35)'
-          }}>🕉️</div>
+          <div style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '80px', height: '80px', borderRadius: '24px', overflow: 'hidden', marginBottom: '16px', boxShadow: '0 12px 32px rgba(74,124,89,0.35)' }}>
+          <img src="/icons/manifest-icon-192.maskable.png" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+          </div>
           <h1 style={{ fontFamily: 'Crimson Text, serif', fontSize: '38px', fontWeight: '700', color: '#1a3d2a', marginBottom: '6px' }}>
             GitaPath
           </h1>

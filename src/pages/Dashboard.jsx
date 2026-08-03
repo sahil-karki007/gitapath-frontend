@@ -76,12 +76,9 @@ export default function Dashboard() {
         boxShadow: '0 2px 20px rgba(0,0,0,0.06)'
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-          <div style={{
-            width: '36px', height: '36px', borderRadius: '50%',
-            background: 'linear-gradient(135deg, #4a7c59, #6aab7d)',
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-            fontSize: '18px', boxShadow: '0 2px 8px rgba(74,124,89,0.3)'
-          }}>🕉️</div>
+          <div style={{ width: '36px', height: '36px', borderRadius: '50%', overflow: 'hidden', boxShadow: '0 2px 8px rgba(74,124,89,0.3)' }}>
+          <img src="/icons/manifest-icon-192.maskable.png" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+          </div>
           <span style={{ fontSize: '22px', fontWeight: '700', fontFamily: 'Crimson Text, serif', color: '#1a3d2a', letterSpacing: '0.5px' }}>
             GitaPath
           </span>
