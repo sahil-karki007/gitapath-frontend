@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 const API = axios.create({
-  baseURL: 'https://gitapath-backend-production.up.railway.app/api',
+  baseURL: 'https://gitapath-backend.onrender.com/api',
 })
 
 API.interceptors.request.use((config) => {
@@ -19,7 +19,7 @@ API.interceptors.response.use(
       const refresh = localStorage.getItem('refresh_token')
       if (refresh) {
         try {
-          const res = await axios.post('https://gitapath-backend-production.up.railway.app/api/token/refresh/', {
+          const res = await axios.post('https://gitapath-backend.onrender.com/api/token/refresh/', {
             refresh,
           })
           localStorage.setItem('access_token', res.data.access)
